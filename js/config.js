@@ -113,7 +113,12 @@ const SITE = {
   /* ---------- Gallery ----------
      Add photos like:  { src: "assets/photo1.jpg", alt: "Patrick and Sandrine" }
      While empty, decorative placeholders are shown. */
-  gallery: [],
+  gallery: [{ src: "assets/3.jpeg", alt: "Sandrine" },
+           { src: "assets/7.jpeg", alt: "Patrick" },
+           { src: "assets/9.jpeg", alt: "Patrick and Sandrine" },
+           { src: "assets/4.jpeg", alt: "Patrick and Sandrine" },
+           { src: "assets/5.jpg", alt: "Patrick and Sandrine" },
+           { src: "assets/1.jpeg", alt: "Patrick and Sandrine" }],
 
   /* ---------- Travel & stay ---------- >>> EDIT <<< ---------- */
   travel: [
