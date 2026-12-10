@@ -21,7 +21,7 @@ const SITE = {
   /* ---------- Hero photo (optional) ----------
      Put a photo in /assets (e.g. assets/hero.jpg) and write "assets/hero.jpg".
      Leave empty "" to use the pattern background. */
-  heroImage: "assets/romantic-garden.jpg",
+  heroImage: "assets/patrick.jpeg",
 
   /* ---------- Schedule & venues ---------- >>> EDIT <<< ---------- */
   events: [
