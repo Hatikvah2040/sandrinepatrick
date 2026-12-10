@@ -147,8 +147,8 @@ const SITE = {
       rw: "Kuhaba kwanyu ni impano ikomeye cyane. Niba mwifuza kudufasha mu bundi buryo, ubufasha bwo gushinga urugo rwacu twabwakira twishimye."
     },
     methods: [
-      { label: "MTN MoMo",  value: "078X XXX XXX", holder: "Patrick NYIRAZO" },
-      { label: "Bank Transfer", value: "Bank name · Account number", holder: "Sandrine Joyeuse MUGABEKAZI" }
+      { label: "MTN MoMo",  value: "0799 907 975", holder: "Patrick NYIRAZO on the names of Jolie UWASE" },
+      { label: "MTN MoMo",  value: "0787 462 434" holder: "Sandrine Joyeuse MUGABEKAZI on the names of Carine NAMBAJIMANA" }
     ]
   },
 
