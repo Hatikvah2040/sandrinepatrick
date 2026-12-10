@@ -156,15 +156,15 @@ const SITE = {
   faq: [
     {
       q: { en: "Can I bring a guest?", rw: "Nshobora kuzana umushyitsi?" },
-      a: { en: "Please refer to your invitation. If it names a plus-one, they are very welcome. Otherwise, kindly contact us.", rw: "Nimurebe ku butumire bwanyu. Niba bugaragaza uwo muzazana, azaze. Bitabaye ibyo, mutumenyeshe." }
+      a: { en: "Yes please you can bring them freely, they are very welcome. Otherwise, kindly contact us.", rw: "Yego rwose, nabo bahawe ikaze iwacu" }
     },
     {
       q: { en: "Are children welcome?", rw: "Abana barakirwa?" },
-      a: { en: "We love your little ones. Please let us know how many children are coming in the RSVP form.", rw: "Dukunda abana banyu. Mutumenyeshe umubare w'abana muzaza muri fomu ya RSVP." }
+      a: { en: "We love your little ones. It will be a great pleasure.", rw: "Dukunda abana kuko ari umugisha. Bizatunezeza." }
     },
     {
       q: { en: "What language will the ceremonies be in?", rw: "Ibirori bizakorerwa mu rurimi ruhe?" },
-      a: { en: "Primarily Kinyarwanda, with English where helpful.", rw: "Cyane cyane mu Kinyarwanda, no mu Cyongereza aho bikenewe." }
+      a: { en: "Primarily Kinyarwanda, with other translations per request.", rw: "Cyane cyane mu Kinyarwanda, no murundi rurimi aho byakenerwa gusemurirwa." }
     },
     {
       q: { en: "Can I take photos during the ceremony?", rw: "Nshobora gufata amafoto mu gihe cy'ibirori?" },
