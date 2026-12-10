@@ -43,7 +43,7 @@ const SITE = {
         en: "We exchange vows before God, our families and friends.",
         rw: "Dusezerana imbere y'Imana, imiryango n'inshuti zacu."
       },
-      place: "Maranatha Church",
+      place: "Maranatha Mission of Rwanda Led by Gospel Community Church(GCC)",
       address: "KK 573 St, Gikondo, Kicukiro District, Kigali, Rwanda",
       map: "Maranatha Church, KK 573 St, Gikondo, Kicukiro District, Kigali, Rwanda"
     },
