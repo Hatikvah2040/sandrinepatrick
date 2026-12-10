@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patrick &amp; Sandrine · Our Wedding</title>
+  <meta name="description" content="Join us in celebrating the wedding of Patrick NYIRAZO and Sandrine Joyeuse MUGABEKAZI.">
+  <meta property="og:title" content="Patrick & Sandrine are getting married">
+  <meta property="og:description" content="Join us in celebrating our wedding. Details, schedule and RSVP.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1D2F25">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav__mono" aria-label="Home">P<span>&amp;</span>S</a>
+  <nav class="nav__links" id="navLinks" aria-label="Main">
+    <a href="#story" data-i18n="nav_story"></a>
+    <a href="#schedule" data-i18n="nav_schedule"></a>
+    <a href="#venue" data-i18n="nav_venue"></a>
+    <a href="#dress" data-i18n="nav_dress"></a>
+    <a href="#gallery" data-i18n="nav_gallery"></a>
+    <a href="#travel" data-i18n="nav_travel"></a>
+    <a href="#faq" data-i18n="nav_faq"></a>
+    <a href="#rsvp" class="nav__cta" data-i18n="nav_rsvp"></a>
+  </nav>
+  <button class="lang" id="langBtn" type="button" aria-label="Change language"></button>
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg" id="heroBg"></div>
+  <div class="hero__pattern pattern" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <p class="kicker kicker--gold" data-i18n="hero_kicker"></p>
+    <div class="hero__ring" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray="2 5"/><circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width=".6"/></svg>
+    </div>
+    <h1 class="hero__names">
+      <span class="n1" id="nameGroom">Patrick</span>
+      <span class="amp">&amp;</span>
+      <span class="n2" id="nameBride">Sandrine</span>
+    </h1>
+    <div class="hero__rule"><i></i><b></b><i></i></div>
+    <p class="hero__date" id="heroDate"></p>
+    <p class="hero__place" id="heroPlace"></p>
+  </div>
+  <a href="#invite" class="hero__scroll" aria-label="Scroll"><span data-i18n="hero_scroll"></span><i></i></a>
+</section>
+
+<!-- ============ INVITATION ============ -->
+<section class="sec sec--paper" id="invite">
+  <div class="wrap wrap--narrow center reveal">
+    <p class="kicker" data-i18n="invite_kicker"></p>
+    <h2 class="title" data-i18n="invite_title"></h2>
+    <p class="lead" data-i18n="invite_text"></p>
+    <div class="names-full">
+      <p>Patrick NYIRAZO</p>
+      <span>&amp;</span>
+      <p>Sandrine Joyeuse MUGABEKAZI</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COUNTDOWN ============ -->
+<section class="count" id="countdown">
+  <div class="count__pattern pattern" aria-hidden="true"></div>
+  <div class="wrap center reveal">
+    <h2 class="script" data-i18n="cd_title"></h2>
+    <div class="count__grid" id="cdGrid">
+      <div><b id="cdD">0</b><span data-i18n="cd_days"></span></div>
+      <div><b id="cdH">0</b><span data-i18n="cd_hours"></span></div>
+      <div><b id="cdM">0</b><span data-i18n="cd_minutes"></span></div>
+      <div><b id="cdS">0</b><span data-i18n="cd_seconds"></span></div>
+    </div>
+    <p class="count__done" id="cdDone" hidden data-i18n="cd_done"></p>
+    <button class="btn btn--ghost" id="calBtn" type="button" data-i18n="add_cal"></button>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section class="sec" id="story">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="kicker" data-i18n="story_kicker"></p>
+      <h2 class="title" data-i18n="story_title"></h2>
+    </header>
+    <ol class="timeline" id="storyList"></ol>
+  </div>
+</section>
+
+<!-- ============ SCHEDULE ============ -->
+<section class="sec sec--green" id="schedule">
+  <div class="sec__pattern pattern" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="kicker kicker--gold" data-i18n="sched_kicker"></p>
+      <h2 class="title title--light" data-i18n="sched_title"></h2>
+      <p class="sched__date" id="schedDate"></p>
+    </header>
+    <div class="sched" id="schedList"></div>
+  </div>
+</section>
+
+<!-- ============ VENUES ============ -->
+<section class="sec" id="venue">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="kicker" data-i18n="venue_kicker"></p>
+      <h2 class="title" data-i18n="venue_title"></h2>
+    </header>
+    <div class="cards" id="venueList"></div>
+  </div>
+</section>
+
+<!-- ============ DRESS CODE ============ -->
+<section class="sec sec--paper" id="dress">
+  <div class="wrap wrap--narrow center">
+    <header class="sec__head reveal">
+      <p class="kicker" data-i18n="dress_kicker"></p>
+      <h2 class="title" data-i18n="dress_title"></h2>
+    </header>
+    <p class="lead reveal" id="dressNote"></p>
+    <ul class="swatches reveal" id="swatches"></ul>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="kicker" data-i18n="gal_kicker"></p>
+      <h2 class="title" data-i18n="gal_title"></h2>
+    </header>
+    <div class="gallery" id="galleryGrid"></div>
+    <p class="center hint reveal"><span data-i18n="gal_hint"></span> <b id="hashtag"></b></p>
+  </div>
+</section>
+
+<!-- ============ TRAVEL ============ -->
+<section class="sec sec--paper" id="travel">
+  <div class="wrap">
+    <header class="sec__head reveal">
+      <p class="kicker" data-i18n="travel_kicker"></p>
+      <h2 class="title" data-i18n="travel_title"></h2>
+    </header>
+    <div class="cards cards--3" id="travelList"></div>
+  </div>
+</section>
+
+<!-- ============ GIFTS ============ -->
+<section class="sec" id="gifts">
+  <div class="wrap wrap--narrow center">
+    <header class="sec__head reveal">
+      <p class="kicker" data-i18n="gifts_kicker"></p>
+      <h2 class="title" data-i18n="gifts_title"></h2>
+    </header>
+    <p class="lead reveal" id="giftText"></p>
+    <div class="gift-list reveal" id="giftList"></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec sec--paper" id="faq">
+  <div class="wrap wrap--narrow">
+    <header class="sec__head reveal">
+      <p class="kicker" data-i18n="faq_kicker"></p>
+      <h2 class="title" data-i18n="faq_title"></h2>
+    </header>
+    <div class="faq reveal" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ RSVP ============ -->
+<section class="sec sec--green" id="rsvp">
+  <div class="sec__pattern pattern" aria-hidden="true"></div>
+  <div class="wrap wrap--form">
+    <header class="sec__head reveal">
+      <p class="kicker kicker--gold" data-i18n="rsvp_kicker"></p>
+      <h2 class="title title--light" data-i18n="rsvp_title"></h2>
+      <p class="sched__date"><span data-i18n="rsvp_by"></span> <b id="rsvpDeadline"></b></p>
+    </header>
+
+    <form class="form reveal" id="rsvpForm" novalidate>
+      <div class="field">
+        <label for="fName" data-i18n="f_name"></label>
+        <input id="fName" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="row">
+        <div class="field"><label for="fEmail" data-i18n="f_email"></label><input id="fEmail" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="fPhone" data-i18n="f_phone"></label><input id="fPhone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+
+      <fieldset class="field">
+        <legend data-i18n="f_attend"></legend>
+        <div class="choice">
+          <input type="radio" id="aYes" name="attending" value="yes"><label for="aYes" data-i18n="f_yes"></label>
+          <input type="radio" id="aNo" name="attending" value="no"><label for="aNo" data-i18n="f_no"></label>
+        </div>
+      </fieldset>
+
+      <div class="row" id="guestRow">
+        <div class="field"><label for="fAdults" data-i18n="f_guests"></label>
+          <select id="fAdults" name="adults"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+        <div class="field"><label for="fKids" data-i18n="f_kids"></label>
+          <select id="fKids" name="children"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+      </div>
+
+      <div class="field"><label for="fDiet" data-i18n="f_diet"></label><input id="fDiet" name="dietary" type="text"></div>
+      <div class="field"><label for="fMsg" data-i18n="f_msg"></label><textarea id="fMsg" name="message" rows="3"></textarea></div>
+
+      <input type="text" name="company" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+      <p class="form__error" id="formError" role="alert" hidden></p>
+      <button class="btn btn--gold" type="submit" id="sendBtn" data-i18n="f_send"></button>
+    </form>
+
+    <div class="thanks" id="thanks" hidden>
+      <div class="thanks__seal" aria-hidden="true"><span>P&amp;S</span></div>
+      <h3 class="script" data-i18n="f_thanks_title"></h3>
+      <p id="thanksMsg"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="foot__pattern pattern" aria-hidden="true"></div>
+  <p class="foot__with" data-i18n="footer_with"></p>
+  <p class="foot__names script">Patrick &amp; Sandrine</p>
+  <p class="foot__full">Patrick NYIRAZO &amp; Sandrine Joyeuse MUGABEKAZI</p>
+  <p class="foot__tag" id="footHashtag"></p>
+  <div class="foot__social" id="social"></div>
+  <p class="foot__small"><span data-i18n="footer_rights"></span> · <span id="footYear"></span></p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" hidden><button type="button" aria-label="Close" id="lbClose">×</button><img alt="" id="lbImg"></div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
