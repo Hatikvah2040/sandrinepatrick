@@ -148,7 +148,7 @@ const SITE = {
     },
     methods: [
       { label: "MTN MoMo",  value: "0799 907 975", holder: "Patrick NYIRAZO on the names of Jolie UWASE" },
-      { label: "MTN MoMo",  value: "0787 462 434" holder: "Sandrine Joyeuse MUGABEKAZI on the names of Carine NAMBAJIMANA" }
+      { label: "MTN MoMo",  value: "0787 462 434", holder: "Sandrine Joyeuse MUGABEKAZI on the names of Carine NAMBAJIMANA" }
     ]
   },
 
