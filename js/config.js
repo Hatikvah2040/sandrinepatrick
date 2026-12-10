@@ -10,7 +10,7 @@ const SITE = {
   /* ---------- The couple ---------- */
   groom: { first: "Patrick", full: "Patrick NYIRAZO", instagram: "" },            // e.g. "https://instagram.com/xxxx"
   bride: { first: "Sandrine", full: "Sandrine Joyeuse MUGABEKAZI", instagram: "" },
-  hashtag: "#PatrickAndSandrine",
+  hashtag: "#PatrickAndSandrine", 
 
   /* ---------- Date (Rwanda = CAT, UTC+02:00) ---------- */
   // >>> EDIT <<<  Format: YYYY-MM-DDTHH:MM:SS+02:00
