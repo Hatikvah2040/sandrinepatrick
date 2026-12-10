@@ -117,7 +117,7 @@ const SITE = {
            { src: "assets/7.jpeg", alt: "Patrick" },
            { src: "assets/9.jpeg", alt: "Patrick and Sandrine" },
            { src: "assets/4.jpeg", alt: "Patrick and Sandrine" },
-           { src: "assets/5.jpg", alt: "Patrick and Sandrine" },
+           { src: "assets/5.jpeg", alt: "Patrick and Sandrine" },
            { src: "assets/1.jpeg", alt: "Patrick and Sandrine" }],
 
   /* ---------- Travel & stay ---------- >>> EDIT <<< ---------- */
